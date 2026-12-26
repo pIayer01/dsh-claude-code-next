@@ -273,6 +273,10 @@ GitHub 仓库：<https://github.com/pIayer01/dsh-claude-code-next>。建议给�
 - `costUsd` / 面板里的费用是 Claude Agent SDK 的**估算值**，不等于 Claude 订阅实扣，也不等于第三方 provider（例如把 Claude 别名映射到自家模型的兼容端点）的实际账单。
 - Claude Code 自己执行工具，DSH 的沙箱/权限不套在它的工具调用上——请把 `cwd` 与 `permissionMode` 收敛到信任范围。
 
+## 鸣谢
+
+- 感谢 [@zhangjunjesse](https://github.com/zhangjunjesse) 创建并维护原项目 [dsh-claude-code](https://github.com/zhangjunjesse/dsh-claude-code)。本项目的 DSH 0.3 适配，以及 Claude Code 可执行文件的自动探测与手动选择功能，都是在原项目基础上完成的。
+
 ## 许可证与归属
 
 - 本仓库自身代码以 **MIT License** 发布，见 [LICENSE](LICENSE)。
