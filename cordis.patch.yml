@@ -1,0 +1,18 @@
+# Bundle wiring used when `dsh plugin add` installs this plugin.
+# Defaults are conservative: acceptEdits (never bypassPermissions), no proxy, and no pinned executable path.
+# timeoutMs = hard abort (2h); warnTimeoutMs / warnIntervalMs = periodic warnings in the panel (defaults 1h / 30m).
+- insert:
+    - id: claude-code
+      name: dsh-claude-code
+      config:
+        model: sonnet
+        permissionMode: acceptEdits
+        maxTurns: 100
+        timeoutMs: 7200000
+        # Optional: pin the claude executable. Unset → auto-detect: VS Code-family extension bundled binary
+        # (anthropic.claude-code-<version>-<platform>/resources/native-binary/claude[.exe]) → Claude Agent SDK
+        # bundled binary → claude on PATH. Supports ~, %VAR% and ${VAR}; on Windows use a native .exe (or .com),
+        # not a .cmd/.bat/.ps1 shim. Can also be set live in the DSH Plugins page
+        # (Plugins → dsh-claude-code → Claude Code executable).
+        # Example (version/platform shown only as an example):
+        # pathToClaudeCodeExecutable: C:/Users/you/.vscode/extensions/anthropic.claude-code-2.1.358-win32-x64/resources/native-binary/claude.exe

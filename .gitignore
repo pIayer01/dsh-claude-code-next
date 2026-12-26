@@ -1,0 +1,11 @@
+node_modules/
+*.log
+.DS_Store
+*.tsbuildinfo
+
+# 本地私有笔记与归档（内部过程、本机环境信息，不进入公开仓库）
+local-notes/
+.dsh/
+
+# 嵌套的独立仓库，自行版本管理；不作为本仓库内容提交
+ds-spec-loop/
